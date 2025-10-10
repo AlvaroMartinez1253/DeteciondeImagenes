@@ -44,7 +44,7 @@ if uploaded_file is not None and model is not None:
             img = img.convert('RGB')
         
         # Mostrar la imagen subida (ajustada para Streamlit)
-        st.image(img, caption='Imagen Subida.', use_column_width=False, width=150)
+        st.image(img, caption='Imagen Subida.', use_container_width=False, width=150)
         
         # Redimensionar la imagen a 32x32 (tamaño de entrada del modelo)
         img_resized = img.resize(IMG_SIZE)
